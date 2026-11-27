@@ -1,0 +1,2098 @@
+[
+  {
+    "seed": 0,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 2.356194490192345,
+    "width_m": 0.031627984059947226,
+    "seconds": 0.1331506910000826
+  },
+  {
+    "seed": 0,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.07408712196941103,
+    "seconds": 0.12071283199998106
+  },
+  {
+    "seed": 1,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.04165975315220406,
+    "seconds": 0.21358116600003996
+  },
+  {
+    "seed": 1,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.04023199019035683,
+    "seconds": 0.20767807200013522
+  },
+  {
+    "seed": 2,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "cylinder",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.045872324426618136,
+    "seconds": 0.3404621780000525
+  },
+  {
+    "seed": 2,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "cylinder",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.04395474135306843,
+    "seconds": 0.37613086700002896
+  },
+  {
+    "seed": 3,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 2.356194490192345,
+    "width_m": 0.026530468385957812,
+    "seconds": 0.1449567309998656
+  },
+  {
+    "seed": 3,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.045234890374133946,
+    "seconds": 0.15986638100002892
+  },
+  {
+    "seed": 4,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.024326076851923666,
+    "seconds": 0.2326718179999716
+  },
+  {
+    "seed": 4,
+    "clutter": 3,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.08,
+    "seconds": 0.2364136009998674
+  },
+  {
+    "seed": 5,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "box",
+      "lego",
+      "box",
+      "lego"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.024326076851923634,
+    "seconds": 0.22184086600009323
+  },
+  {
+    "seed": 5,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "box",
+      "lego",
+      "box",
+      "lego"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.02789952435937227,
+    "seconds": 0.2492056670000693
+  },
+  {
+    "seed": 6,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.029735378340568448,
+    "seconds": 0.14175940800009812
+  },
+  {
+    "seed": 6,
+    "clutter": 1,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.08,
+    "seconds": 0.1570221209999545
+  },
+  {
+    "seed": 7,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.027793978682960015,
+    "seconds": 0.219944182999825
+  },
+  {
+    "seed": 7,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.07073869084507034,
+    "seconds": 0.224433425999905
+  },
+  {
+    "seed": 8,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "lego",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.027225201962052872,
+    "seconds": 0.3362196260000019
+  },
+  {
+    "seed": 8,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "lego",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.02824024823537255,
+    "seconds": 0.2851581279999209
+  },
+  {
+    "seed": 9,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.028531974588012977,
+    "seconds": 0.1172396760000538
+  },
+  {
+    "seed": 9,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.03042489926777788,
+    "seconds": 0.12705285800007005
+  },
+  {
+    "seed": 10,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "duck",
+      "box",
+      "lego"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.026446521093684436,
+    "seconds": 0.20667988699983653
+  },
+  {
+    "seed": 10,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "duck",
+      "box",
+      "lego"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.06527971443589142,
+    "seconds": 0.18247936599982495
+  },
+  {
+    "seed": 11,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.0333787080137891,
+    "seconds": 0.5205650550001337
+  },
+  {
+    "seed": 11,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.08,
+    "seconds": 0.3878905159999704
+  },
+  {
+    "seed": 12,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.08,
+    "seconds": 0.1333440849998624
+  },
+  {
+    "seed": 12,
+    "clutter": 1,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.08,
+    "seconds": 0.15274422599986792
+  },
+  {
+    "seed": 13,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego",
+      "lego",
+      "duck"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.028950966891481328,
+    "seconds": 0.1449259799999254
+  },
+  {
+    "seed": 13,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego",
+      "lego",
+      "duck"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.029191292222308374,
+    "seconds": 0.21007776200008266
+  },
+  {
+    "seed": 14,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "cylinder",
+      "box",
+      "box",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.03406132706559332,
+    "seconds": 0.23754963600003975
+  },
+  {
+    "seed": 14,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "cylinder",
+      "box",
+      "box",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.03734197349658217,
+    "seconds": 0.23324664799997663
+  },
+  {
+    "seed": 15,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.08,
+    "seconds": 0.14425422599992999
+  },
+  {
+    "seed": 15,
+    "clutter": 1,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.08,
+    "seconds": 0.13218774899996788
+  },
+  {
+    "seed": 16,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "duck"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.03318951493517166,
+    "seconds": 0.2548907049999798
+  },
+  {
+    "seed": 16,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "duck"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.060517877553545193,
+    "seconds": 0.2397347890000674
+  },
+  {
+    "seed": 17,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.031182702692081274,
+    "seconds": 0.4449107450000156
+  },
+  {
+    "seed": 17,
+    "clutter": 5,
+    "kind": "other",
+    "success": false,
+    "failure": "unreachable",
+    "shapes": [
+      "cylinder",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.08,
+    "seconds": 0.19588457200006815
+  },
+  {
+    "seed": 18,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.032868009579688225,
+    "seconds": 0.10413060900009441
+  },
+  {
+    "seed": 18,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.08,
+    "seconds": 0.12243472600016503
+  },
+  {
+    "seed": 19,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "lego",
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.02795081255624718,
+    "seconds": 0.21508614899994427
+  },
+  {
+    "seed": 19,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "lego",
+      "box"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.027841748651302612,
+    "seconds": 0.21822424699985277
+  },
+  {
+    "seed": 20,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.031949033975012066,
+    "seconds": 0.3943021330001102
+  },
+  {
+    "seed": 20,
+    "clutter": 5,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.08,
+    "seconds": 0.3987642020001658
+  },
+  {
+    "seed": 21,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.04122101313366036,
+    "seconds": 0.09499486599997908
+  },
+  {
+    "seed": 21,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder"
+    ],
+    "jaw_angle_rad": 2.356194490192345,
+    "width_m": 0.0452819187016236,
+    "seconds": 0.10184615499997562
+  },
+  {
+    "seed": 22,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.03244873518763559,
+    "seconds": 0.22852628400005415
+  },
+  {
+    "seed": 22,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.08,
+    "seconds": 0.230318299000146
+  },
+  {
+    "seed": 23,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "lego"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.024841311429920236,
+    "seconds": 0.35626473599995734
+  },
+  {
+    "seed": 23,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "lego"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.08,
+    "seconds": 0.3583209410001018
+  },
+  {
+    "seed": 24,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.025587147194879062,
+    "seconds": 0.12763672599999154
+  },
+  {
+    "seed": 24,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.08,
+    "seconds": 0.14632977799988112
+  },
+  {
+    "seed": 25,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 2.356194490192345,
+    "width_m": 0.026196775250471416,
+    "seconds": 0.20227816500005247
+  },
+  {
+    "seed": 25,
+    "clutter": 3,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 2.356194490192345,
+    "width_m": 0.08,
+    "seconds": 0.21314895399996203
+  },
+  {
+    "seed": 26,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box",
+      "box",
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.08,
+    "seconds": 0.45709055899988016
+  },
+  {
+    "seed": 26,
+    "clutter": 5,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box",
+      "box",
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.08,
+    "seconds": 0.42090882200000124
+  },
+  {
+    "seed": 27,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.031397196739535393,
+    "seconds": 0.122649765999995
+  },
+  {
+    "seed": 27,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.07043483904110971,
+    "seconds": 0.12132436899992172
+  },
+  {
+    "seed": 28,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.02790563680765371,
+    "seconds": 0.18570848500007742
+  },
+  {
+    "seed": 28,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 2.356194490192345,
+    "width_m": 0.08,
+    "seconds": 0.1969647979999536
+  },
+  {
+    "seed": 29,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "cylinder",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 2.356194490192345,
+    "width_m": 0.029938929148489644,
+    "seconds": 0.3105031519999102
+  },
+  {
+    "seed": 29,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "cylinder",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.04661681486684033,
+    "seconds": 0.34480651199987733
+  },
+  {
+    "seed": 30,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.029419908652954664,
+    "seconds": 0.13415331300006983
+  },
+  {
+    "seed": 30,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.08,
+    "seconds": 0.13692638699990312
+  },
+  {
+    "seed": 31,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.024913422105161398,
+    "seconds": 0.1921751200000017
+  },
+  {
+    "seed": 31,
+    "clutter": 3,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.08,
+    "seconds": 0.19004752499995448
+  },
+  {
+    "seed": 32,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": false,
+    "failure": "unreachable",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.032036918991577026,
+    "seconds": 0.1751765730000443
+  },
+  {
+    "seed": 32,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.08,
+    "seconds": 0.35479405599994607
+  },
+  {
+    "seed": 33,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.034903687696894135,
+    "seconds": 0.1365255089999664
+  },
+  {
+    "seed": 33,
+    "clutter": 1,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 2.356194490192345,
+    "width_m": 0.08,
+    "seconds": 0.19761481199998343
+  },
+  {
+    "seed": 34,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "duck",
+      "duck"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.03112413862005694,
+    "seconds": 0.16928753999991386
+  },
+  {
+    "seed": 34,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "duck",
+      "duck"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.0644719280647544,
+    "seconds": 0.19910235899988038
+  },
+  {
+    "seed": 35,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box",
+      "cylinder",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.08,
+    "seconds": 0.5083789190000516
+  },
+  {
+    "seed": 35,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "cylinder",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.08,
+    "seconds": 0.4487828779999745
+  },
+  {
+    "seed": 36,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.03128895757926824,
+    "seconds": 0.15187796700001854
+  },
+  {
+    "seed": 36,
+    "clutter": 1,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.08,
+    "seconds": 0.17180183400000715
+  },
+  {
+    "seed": 37,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "cylinder",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.03185063072583361,
+    "seconds": 0.17816570800005138
+  },
+  {
+    "seed": 37,
+    "clutter": 3,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "cylinder",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.08,
+    "seconds": 0.16486231399994722
+  },
+  {
+    "seed": 38,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.027812253933355124,
+    "seconds": 0.30573831500009874
+  },
+  {
+    "seed": 38,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.08,
+    "seconds": 0.32983221799986495
+  },
+  {
+    "seed": 39,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.02716322049204467,
+    "seconds": 0.1459899439998935
+  },
+  {
+    "seed": 39,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.05762178884657979,
+    "seconds": 0.13137120999999752
+  },
+  {
+    "seed": 40,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.04306004899304543,
+    "seconds": 0.1515358459998879
+  },
+  {
+    "seed": 40,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.04188687804248381,
+    "seconds": 0.150814900000114
+  },
+  {
+    "seed": 41,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "duck",
+      "box",
+      "box",
+      "box",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.06835077835259973,
+    "seconds": 0.44285334900018825
+  },
+  {
+    "seed": 41,
+    "clutter": 5,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "duck",
+      "box",
+      "box",
+      "box",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.08,
+    "seconds": 0.35775613099986003
+  },
+  {
+    "seed": 42,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.044600711925207884,
+    "seconds": 0.15172941900004844
+  },
+  {
+    "seed": 42,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.044977793386778736,
+    "seconds": 0.13415783099981127
+  },
+  {
+    "seed": 43,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.03706140047846107,
+    "seconds": 0.14784094499987077
+  },
+  {
+    "seed": 43,
+    "clutter": 3,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.08,
+    "seconds": 0.24062046500012002
+  },
+  {
+    "seed": 44,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.023799217092396345,
+    "seconds": 0.31610190600008536
+  },
+  {
+    "seed": 44,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.08,
+    "seconds": 0.3848574569999528
+  },
+  {
+    "seed": 45,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.027993880307954355,
+    "seconds": 0.1891722560001199
+  },
+  {
+    "seed": 45,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.04513091486744134,
+    "seconds": 0.1284550370000943
+  },
+  {
+    "seed": 46,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.024505802273188826,
+    "seconds": 0.17943770800002312
+  },
+  {
+    "seed": 46,
+    "clutter": 3,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.08,
+    "seconds": 0.20445673599988368
+  },
+  {
+    "seed": 47,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "lego",
+      "cylinder",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.029191292222307874,
+    "seconds": 0.273753385999953
+  },
+  {
+    "seed": 47,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "lego",
+      "cylinder",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.036555997862034104,
+    "seconds": 0.2913357059999271
+  },
+  {
+    "seed": 48,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.030984222450627867,
+    "seconds": 0.13176371200006542
+  },
+  {
+    "seed": 48,
+    "clutter": 1,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.08,
+    "seconds": 0.15113519400006226
+  },
+  {
+    "seed": 49,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.03234191730834095,
+    "seconds": 0.23720322300005137
+  },
+  {
+    "seed": 49,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.06783071494697435,
+    "seconds": 0.23324843400018835
+  },
+  {
+    "seed": 50,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "cylinder",
+      "box",
+      "duck",
+      "cylinder",
+      "lego"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.02226140285596115,
+    "seconds": 0.17503937800006497
+  },
+  {
+    "seed": 50,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "box",
+      "duck",
+      "cylinder",
+      "lego"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.07358025512778059,
+    "seconds": 0.219995759999847
+  },
+  {
+    "seed": 51,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.02741343801993393,
+    "seconds": 0.10794283099994573
+  },
+  {
+    "seed": 51,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.02992997298888846,
+    "seconds": 0.1473034559999178
+  },
+  {
+    "seed": 52,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "lego",
+      "box"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.027578119688484524,
+    "seconds": 0.25181706199987275
+  },
+  {
+    "seed": 52,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "lego",
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.05988559688785769,
+    "seconds": 0.25592803199992886
+  },
+  {
+    "seed": 53,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "cylinder",
+      "cylinder",
+      "duck",
+      "lego"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.028438501243114117,
+    "seconds": 0.1941854260001037
+  },
+  {
+    "seed": 53,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "cylinder",
+      "cylinder",
+      "duck",
+      "lego"
+    ],
+    "jaw_angle_rad": 0.7853981633974483,
+    "width_m": 0.031905468826730427,
+    "seconds": 0.1886217150001812
+  },
+  {
+    "seed": 54,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.022654428465433085,
+    "seconds": 0.150354722999964
+  },
+  {
+    "seed": 54,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.08,
+    "seconds": 0.17081782199988993
+  },
+  {
+    "seed": 55,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "lego",
+      "box"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.02796678459533486,
+    "seconds": 0.19360341999981756
+  },
+  {
+    "seed": 55,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "lego",
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.03836536071071564,
+    "seconds": 0.16560409099997742
+  },
+  {
+    "seed": 56,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "cylinder",
+      "box",
+      "duck",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.02851610974094812,
+    "seconds": 0.37764058499988096
+  },
+  {
+    "seed": 56,
+    "clutter": 5,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "cylinder",
+      "box",
+      "duck",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 2.356194490192345,
+    "width_m": 0.08,
+    "seconds": 0.3957352439999795
+  },
+  {
+    "seed": 57,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.08,
+    "seconds": 0.14134399400018083
+  },
+  {
+    "seed": 57,
+    "clutter": 1,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.08,
+    "seconds": 0.1459239629998592
+  },
+  {
+    "seed": 58,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "lego"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.028551799131310382,
+    "seconds": 0.21195252799998343
+  },
+  {
+    "seed": 58,
+    "clutter": 3,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box",
+      "box",
+      "lego"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.08,
+    "seconds": 0.23484898399988197
+  },
+  {
+    "seed": 59,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "duck",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.0273721308140376,
+    "seconds": 0.4148075840000729
+  },
+  {
+    "seed": 59,
+    "clutter": 5,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "duck",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 2.356194490192345,
+    "width_m": 0.08,
+    "seconds": 0.36286947000007785
+  },
+  {
+    "seed": 60,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.037356555552173196,
+    "seconds": 0.13769845999991048
+  },
+  {
+    "seed": 60,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.08,
+    "seconds": 0.2045746589999453
+  },
+  {
+    "seed": 61,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "lego"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.0243260768519237,
+    "seconds": 0.20771275700008118
+  },
+  {
+    "seed": 61,
+    "clutter": 3,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box",
+      "box",
+      "lego"
+    ],
+    "jaw_angle_rad": 2.356194490192345,
+    "width_m": 0.08,
+    "seconds": 0.21159560800015242
+  },
+  {
+    "seed": 62,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.02635896342465671,
+    "seconds": 0.3470479439999963
+  },
+  {
+    "seed": 62,
+    "clutter": 5,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.05087794621856054,
+    "seconds": 0.3311530369999218
+  },
+  {
+    "seed": 63,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.08,
+    "seconds": 0.12789149900004304
+  },
+  {
+    "seed": 63,
+    "clutter": 1,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 1.5707963267948966,
+    "width_m": 0.08,
+    "seconds": 0.18378470699985883
+  },
+  {
+    "seed": 64,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.024326076851923728,
+    "seconds": 0.18017373599991515
+  },
+  {
+    "seed": 64,
+    "clutter": 3,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.028732856233807384,
+    "seconds": 0.1949414580001303
+  },
+  {
+    "seed": 65,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.035396289474919636,
+    "seconds": 0.3459508390001247
+  },
+  {
+    "seed": 65,
+    "clutter": 5,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "box"
+    ],
+    "jaw_angle_rad": 1.1780972450961724,
+    "width_m": 0.08,
+    "seconds": 0.3772501440000724
+  },
+  {
+    "seed": 66,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.027814244600280653,
+    "seconds": 0.12669700499986902
+  },
+  {
+    "seed": 66,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "lego"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.02962646614166789,
+    "seconds": 0.11115300100004788
+  },
+  {
+    "seed": 67,
+    "clutter": 3,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "lego",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.025571814741067712,
+    "seconds": 0.16601713699992615
+  },
+  {
+    "seed": 67,
+    "clutter": 3,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box",
+      "lego",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.08,
+    "seconds": 0.18092372599994633
+  },
+  {
+    "seed": 68,
+    "clutter": 5,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 2.748893571891069,
+    "width_m": 0.021772238958727,
+    "seconds": 0.3419124810000085
+  },
+  {
+    "seed": 68,
+    "clutter": 5,
+    "kind": "other",
+    "success": false,
+    "failure": "not_held",
+    "shapes": [
+      "box",
+      "box",
+      "box",
+      "box",
+      "cylinder"
+    ],
+    "jaw_angle_rad": 1.9634954084936207,
+    "width_m": 0.08,
+    "seconds": 0.3101938989998416
+  },
+  {
+    "seed": 69,
+    "clutter": 1,
+    "kind": "teacher",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.0,
+    "width_m": 0.02861857595912931,
+    "seconds": 0.13581544700014092
+  },
+  {
+    "seed": 69,
+    "clutter": 1,
+    "kind": "other",
+    "success": true,
+    "failure": "success",
+    "shapes": [
+      "box"
+    ],
+    "jaw_angle_rad": 0.39269908169872414,
+    "width_m": 0.04243566932534982,
+    "seconds": 0.128518903999975
+  }
+]
