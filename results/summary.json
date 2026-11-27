@@ -1,0 +1,613 @@
+{
+  "success_definition": "After the lift, some object's center is at least 5 cm above its settled height and within 7 cm horizontally of the gripper. target_held is the same test for the object whose settled xy was closest to the commanded grasp, within 8 cm.",
+  "protocol": {
+    "eval_seeds": [
+      10000,
+      10049
+    ],
+    "n_eval_seeds": 50,
+    "train_seeds": [
+      0,
+      69
+    ],
+    "n_train_seeds": 70,
+    "clutter": [
+      1,
+      3,
+      5
+    ],
+    "methods": [
+      "centroid",
+      "antipodal",
+      "learned"
+    ],
+    "noise_m": [
+      0.0,
+      0.002,
+      0.005,
+      0.008,
+      0.015
+    ],
+    "cameras": [
+      "overhead",
+      "angled"
+    ],
+    "ablation_clutter": 3,
+    "image": [
+      160,
+      120
+    ],
+    "epochs": 60,
+    "tuned_on_seeds": [
+      0,
+      7
+    ],
+    "note": "Object poses for an evaluation seed do not depend on the method. Each method is restored to the same settled pose before it moves."
+  },
+  "n_trials": 1200,
+  "n_main_trials": 450,
+  "cells": [
+    {
+      "method": "antipodal",
+      "clutter": 3,
+      "camera": "angled",
+      "noise_m": 0.0,
+      "successes": 48,
+      "trials": 50,
+      "rate": 0.96,
+      "wilson95": [
+        0.8653966212204534,
+        0.9889613473391734
+      ],
+      "target_held": 48,
+      "target_held_rate": 0.96,
+      "mean_seconds": 0.21266720745997192
+    },
+    {
+      "method": "centroid",
+      "clutter": 3,
+      "camera": "angled",
+      "noise_m": 0.0,
+      "successes": 35,
+      "trials": 50,
+      "rate": 0.7,
+      "wilson95": [
+        0.562493877226366,
+        0.8089661091039063
+      ],
+      "target_held": 35,
+      "target_held_rate": 0.7,
+      "mean_seconds": 0.21534054632000335
+    },
+    {
+      "method": "learned",
+      "clutter": 3,
+      "camera": "angled",
+      "noise_m": 0.0,
+      "successes": 28,
+      "trials": 50,
+      "rate": 0.56,
+      "wilson95": [
+        0.4230578680014353,
+        0.6883801278976466
+      ],
+      "target_held": 28,
+      "target_held_rate": 0.56,
+      "mean_seconds": 0.21173547108001003
+    },
+    {
+      "method": "antipodal",
+      "clutter": 1,
+      "camera": "overhead",
+      "noise_m": 0.0,
+      "successes": 42,
+      "trials": 50,
+      "rate": 0.84,
+      "wilson95": [
+        0.7148551903823401,
+        0.9166267863791231
+      ],
+      "target_held": 42,
+      "target_held_rate": 0.84,
+      "mean_seconds": 0.1272695709799882
+    },
+    {
+      "method": "centroid",
+      "clutter": 1,
+      "camera": "overhead",
+      "noise_m": 0.0,
+      "successes": 29,
+      "trials": 50,
+      "rate": 0.58,
+      "wilson95": [
+        0.4423319668777783,
+        0.7062520276543307
+      ],
+      "target_held": 29,
+      "target_held_rate": 0.58,
+      "mean_seconds": 0.13362169542000174
+    },
+    {
+      "method": "learned",
+      "clutter": 1,
+      "camera": "overhead",
+      "noise_m": 0.0,
+      "successes": 30,
+      "trials": 50,
+      "rate": 0.6,
+      "wilson95": [
+        0.4618118910275937,
+        0.7239181021375425
+      ],
+      "target_held": 30,
+      "target_held_rate": 0.6,
+      "mean_seconds": 0.13552142498001105
+    },
+    {
+      "method": "antipodal",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.0,
+      "successes": 49,
+      "trials": 50,
+      "rate": 0.98,
+      "wilson95": [
+        0.8950431352816304,
+        0.9964608319110235
+      ],
+      "target_held": 49,
+      "target_held_rate": 0.98,
+      "mean_seconds": 0.24704050217999793
+    },
+    {
+      "method": "centroid",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.0,
+      "successes": 36,
+      "trials": 50,
+      "rate": 0.72,
+      "wilson95": [
+        0.5833461285401034,
+        0.8252598564231963
+      ],
+      "target_held": 35,
+      "target_held_rate": 0.7,
+      "mean_seconds": 0.2206099712399964
+    },
+    {
+      "method": "learned",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.0,
+      "successes": 40,
+      "trials": 50,
+      "rate": 0.8,
+      "wilson95": [
+        0.6696262789551477,
+        0.8875637005402612
+      ],
+      "target_held": 40,
+      "target_held_rate": 0.8,
+      "mean_seconds": 0.2153100561200199
+    },
+    {
+      "method": "antipodal",
+      "clutter": 5,
+      "camera": "overhead",
+      "noise_m": 0.0,
+      "successes": 47,
+      "trials": 50,
+      "rate": 0.94,
+      "wilson95": [
+        0.8378265662912299,
+        0.9793854036353695
+      ],
+      "target_held": 47,
+      "target_held_rate": 0.94,
+      "mean_seconds": 0.32031103759999496
+    },
+    {
+      "method": "centroid",
+      "clutter": 5,
+      "camera": "overhead",
+      "noise_m": 0.0,
+      "successes": 39,
+      "trials": 50,
+      "rate": 0.78,
+      "wilson95": [
+        0.6475818431054045,
+        0.8724621377569771
+      ],
+      "target_held": 32,
+      "target_held_rate": 0.64,
+      "mean_seconds": 0.3203822377999995
+    },
+    {
+      "method": "learned",
+      "clutter": 5,
+      "camera": "overhead",
+      "noise_m": 0.0,
+      "successes": 39,
+      "trials": 50,
+      "rate": 0.78,
+      "wilson95": [
+        0.6475818431054045,
+        0.8724621377569771
+      ],
+      "target_held": 34,
+      "target_held_rate": 0.68,
+      "mean_seconds": 0.31746420304000367
+    },
+    {
+      "method": "antipodal",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.002,
+      "successes": 48,
+      "trials": 50,
+      "rate": 0.96,
+      "wilson95": [
+        0.8653966212204534,
+        0.9889613473391734
+      ],
+      "target_held": 48,
+      "target_held_rate": 0.96,
+      "mean_seconds": 0.20579354573999353
+    },
+    {
+      "method": "centroid",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.002,
+      "successes": 37,
+      "trials": 50,
+      "rate": 0.74,
+      "wilson95": [
+        0.6044657801100008,
+        0.8412862034863262
+      ],
+      "target_held": 36,
+      "target_held_rate": 0.72,
+      "mean_seconds": 0.21934886196001116
+    },
+    {
+      "method": "learned",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.002,
+      "successes": 36,
+      "trials": 50,
+      "rate": 0.72,
+      "wilson95": [
+        0.5833461285401034,
+        0.8252598564231963
+      ],
+      "target_held": 36,
+      "target_held_rate": 0.72,
+      "mean_seconds": 0.21093520041999908
+    },
+    {
+      "method": "antipodal",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.005,
+      "successes": 49,
+      "trials": 50,
+      "rate": 0.98,
+      "wilson95": [
+        0.8950431352816304,
+        0.9964608319110235
+      ],
+      "target_held": 49,
+      "target_held_rate": 0.98,
+      "mean_seconds": 0.20903412121998372
+    },
+    {
+      "method": "centroid",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.005,
+      "successes": 31,
+      "trials": 50,
+      "rate": 0.62,
+      "wilson95": [
+        0.4815019502239357,
+        0.7413740415742278
+      ],
+      "target_held": 30,
+      "target_held_rate": 0.6,
+      "mean_seconds": 0.21894926034000037
+    },
+    {
+      "method": "learned",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.005,
+      "successes": 30,
+      "trials": 50,
+      "rate": 0.6,
+      "wilson95": [
+        0.4618118910275937,
+        0.7239181021375425
+      ],
+      "target_held": 30,
+      "target_held_rate": 0.6,
+      "mean_seconds": 0.2140664909399675
+    },
+    {
+      "method": "antipodal",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.008,
+      "successes": 42,
+      "trials": 50,
+      "rate": 0.84,
+      "wilson95": [
+        0.7148551903823401,
+        0.9166267863791231
+      ],
+      "target_held": 42,
+      "target_held_rate": 0.84,
+      "mean_seconds": 0.1999198193999973
+    },
+    {
+      "method": "centroid",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.008,
+      "successes": 22,
+      "trials": 50,
+      "rate": 0.44,
+      "wilson95": [
+        0.3116198721023534,
+        0.5769421319985648
+      ],
+      "target_held": 21,
+      "target_held_rate": 0.42,
+      "mean_seconds": 0.2117538737800078
+    },
+    {
+      "method": "learned",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.008,
+      "successes": 23,
+      "trials": 50,
+      "rate": 0.46,
+      "wilson95": [
+        0.3296943460178263,
+        0.5960136567161192
+      ],
+      "target_held": 23,
+      "target_held_rate": 0.46,
+      "mean_seconds": 0.20879535556001882
+    },
+    {
+      "method": "antipodal",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.015,
+      "successes": 3,
+      "trials": 50,
+      "rate": 0.06,
+      "wilson95": [
+        0.020614596364630478,
+        0.16217343370877002
+      ],
+      "target_held": 3,
+      "target_held_rate": 0.06,
+      "mean_seconds": 0.18349899683998502
+    },
+    {
+      "method": "centroid",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.015,
+      "successes": 1,
+      "trials": 50,
+      "rate": 0.02,
+      "wilson95": [
+        0.0035391680889764604,
+        0.10495686471836953
+      ],
+      "target_held": 1,
+      "target_held_rate": 0.02,
+      "mean_seconds": 0.18863987389999237
+    },
+    {
+      "method": "learned",
+      "clutter": 3,
+      "camera": "overhead",
+      "noise_m": 0.015,
+      "successes": 0,
+      "trials": 50,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.07135003417431873
+      ],
+      "target_held": 0,
+      "target_held_rate": 0.0,
+      "mean_seconds": 0.18137829417999454
+    }
+  ],
+  "failures_main": {
+    "centroid": {
+      "not_held": 43,
+      "success": 104,
+      "unreachable": 3
+    },
+    "antipodal": {
+      "success": 138,
+      "not_held": 11,
+      "unreachable": 1
+    },
+    "learned": {
+      "success": 109,
+      "not_held": 41
+    }
+  },
+  "by_target_shape_main": [
+    {
+      "method": "centroid",
+      "shape": "box",
+      "target_held": 63,
+      "trials": 115,
+      "rate": 0.5478260869565217,
+      "wilson95": [
+        0.4567826246113187,
+        0.6357775563354204
+      ]
+    },
+    {
+      "method": "centroid",
+      "shape": "cylinder",
+      "target_held": 25,
+      "trials": 25,
+      "rate": 1.0,
+      "wilson95": [
+        0.8668035060468213,
+        1.0
+      ]
+    },
+    {
+      "method": "centroid",
+      "shape": "duck",
+      "target_held": 6,
+      "trials": 8,
+      "rate": 0.75,
+      "wilson95": [
+        0.40926987910258916,
+        0.9285223111419724
+      ]
+    },
+    {
+      "method": "centroid",
+      "shape": "lego",
+      "target_held": 2,
+      "trials": 2,
+      "rate": 1.0,
+      "wilson95": [
+        0.34237195288961925,
+        1.0
+      ]
+    },
+    {
+      "method": "antipodal",
+      "shape": "box",
+      "target_held": 97,
+      "trials": 105,
+      "rate": 0.9238095238095239,
+      "wilson95": [
+        0.8568122391570511,
+        0.9608898159395297
+      ]
+    },
+    {
+      "method": "antipodal",
+      "shape": "cylinder",
+      "target_held": 21,
+      "trials": 25,
+      "rate": 0.84,
+      "wilson95": [
+        0.6534598601976183,
+        0.9359665239142201
+      ]
+    },
+    {
+      "method": "antipodal",
+      "shape": "duck",
+      "target_held": 1,
+      "trials": 1,
+      "rate": 1.0,
+      "wilson95": [
+        0.20654329147389294,
+        1.0
+      ]
+    },
+    {
+      "method": "antipodal",
+      "shape": "lego",
+      "target_held": 19,
+      "trials": 19,
+      "rate": 1.0,
+      "wilson95": [
+        0.8318156346315496,
+        1.0
+      ]
+    },
+    {
+      "method": "learned",
+      "shape": "box",
+      "target_held": 77,
+      "trials": 120,
+      "rate": 0.6416666666666667,
+      "wilson95": [
+        0.5527036937000394,
+        0.721840562834114
+      ]
+    },
+    {
+      "method": "learned",
+      "shape": "cylinder",
+      "target_held": 14,
+      "trials": 17,
+      "rate": 0.8235294117647058,
+      "wilson95": [
+        0.5897007098262422,
+        0.9380898628745101
+      ]
+    },
+    {
+      "method": "learned",
+      "shape": "duck",
+      "target_held": 8,
+      "trials": 8,
+      "rate": 1.0,
+      "wilson95": [
+        0.6755843804891231,
+        1.0
+      ]
+    },
+    {
+      "method": "learned",
+      "shape": "lego",
+      "target_held": 5,
+      "trials": 5,
+      "rate": 1.0,
+      "wilson95": [
+        0.5655085052479191,
+        1.0
+      ]
+    }
+  ],
+  "timing": {
+    "mean_seconds_main": 0.22639229992889037,
+    "n_main": 450
+  },
+  "learned": {
+    "epochs": 60,
+    "lr": 0.03,
+    "l2": 0.001,
+    "seed": 0,
+    "n_samples": 140,
+    "positive_rate": 0.7571428571428571,
+    "train_nll": 0.22290881254662592,
+    "baseline_nll": 0.5543509810890997,
+    "history_tail": [
+      0.2301,
+      0.22683,
+      0.2241,
+      0.23056,
+      0.22291
+    ],
+    "train_executions": 140,
+    "train_execution_successes": 106,
+    "label": "Each training scene executes the geometric teacher's grasp and one other candidate. The label is whether that grasp held an object, not the teacher's score."
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "pybullet": "3.2.7"
+  }
+}
